@@ -23,7 +23,11 @@ product = Product("Ноутбук", 50000)
 product.show_info()
 
 product.price = 55000
-
-product.price = -100
-
 print("Новая цена:", product.price)
+
+try:
+    product.price = -100
+except ValueError as error:
+    print("Ошибка:", error)
+
+print("Текущая цена:", product.price)
